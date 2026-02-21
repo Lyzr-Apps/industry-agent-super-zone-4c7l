@@ -1,0 +1,250 @@
+{
+  "agent_name": "Industry Setup Coordinator",
+  "agent_id": "699958d62443fd6bb156f628",
+  "description": "Coordinates sub-agents to research equipment, design workflows, and check compliance; aggregates results into a unified industry setup plan",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "equipment_and_infrastructure": {
+      "required_machinery": [
+        {
+          "name": "string",
+          "description": "string",
+          "estimated_cost": "string",
+          "priority": "string"
+        }
+      ],
+      "recommended_tools": [
+        {
+          "name": "string",
+          "description": "string",
+          "estimated_cost": "string"
+        }
+      ],
+      "facility_layout": {
+        "recommended_size": "string",
+        "layout_description": "string",
+        "key_areas": [
+          "string"
+        ]
+      },
+      "infrastructure_needs": [
+        {
+          "category": "string",
+          "requirements": "string",
+          "estimated_cost": "string"
+        }
+      ],
+      "total_estimated_budget": "string",
+      "summary": "string"
+    },
+    "production_workflow": {
+      "production_steps": [
+        {
+          "step_number": "number",
+          "name": "string",
+          "description": "string",
+          "duration_estimate": "string",
+          "key_equipment": "string"
+        }
+      ],
+      "sops": [
+        {
+          "title": "string",
+          "process": "string",
+          "safety_notes": "string"
+        }
+      ],
+      "staffing_plan": {
+        "total_staff": "string",
+        "roles": [
+          {
+            "title": "string",
+            "count": "string",
+            "responsibilities": "string"
+          }
+        ],
+        "shift_structure": "string"
+      },
+      "quality_checkpoints": [
+        {
+          "checkpoint_name": "string",
+          "stage": "string",
+          "criteria": "string",
+          "frequency": "string"
+        }
+      ],
+      "capacity_estimate": "string",
+      "summary": "string"
+    },
+    "compliance_and_regulatory": {
+      "required_certifications": [
+        {
+          "name": "string",
+          "issuing_body": "string",
+          "description": "string",
+          "estimated_timeline": "string",
+          "estimated_cost": "string",
+          "status": "string"
+        }
+      ],
+      "permits_and_licenses": [
+        {
+          "name": "string",
+          "level": "string",
+          "description": "string",
+          "estimated_timeline": "string",
+          "estimated_cost": "string"
+        }
+      ],
+      "safety_standards": [
+        {
+          "standard_name": "string",
+          "description": "string",
+          "requirements": "string",
+          "status": "string"
+        }
+      ],
+      "environmental_regulations": [
+        {
+          "regulation_name": "string",
+          "description": "string",
+          "requirements": "string",
+          "status": "string"
+        }
+      ],
+      "recommended_certifications": [
+        {
+          "name": "string",
+          "description": "string",
+          "benefit": "string",
+          "estimated_cost": "string"
+        }
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "equipment_and_infrastructure": {
+      "required_machinery": [
+        {
+          "name": "sample string",
+          "description": "sample string",
+          "estimated_cost": "sample string",
+          "priority": "sample string"
+        }
+      ],
+      "recommended_tools": [
+        {
+          "name": "sample string",
+          "description": "sample string",
+          "estimated_cost": "sample string"
+        }
+      ],
+      "facility_layout": {
+        "recommended_size": "sample string",
+        "layout_description": "sample string",
+        "key_areas": [
+          "sample string"
+        ]
+      },
+      "infrastructure_needs": [
+        {
+          "category": "sample string",
+          "requirements": "sample string",
+          "estimated_cost": "sample string"
+        }
+      ],
+      "total_estimated_budget": "sample string",
+      "summary": "sample string"
+    },
+    "production_workflow": {
+      "production_steps": [
+        {
+          "step_number": 0,
+          "name": "sample string",
+          "description": "sample string",
+          "duration_estimate": "sample string",
+          "key_equipment": "sample string"
+        }
+      ],
+      "sops": [
+        {
+          "title": "sample string",
+          "process": "sample string",
+          "safety_notes": "sample string"
+        }
+      ],
+      "staffing_plan": {
+        "total_staff": "sample string",
+        "roles": [
+          {
+            "title": "sample string",
+            "count": "sample string",
+            "responsibilities": "sample string"
+          }
+        ],
+        "shift_structure": "sample string"
+      },
+      "quality_checkpoints": [
+        {
+          "checkpoint_name": "sample string",
+          "stage": "sample string",
+          "criteria": "sample string",
+          "frequency": "sample string"
+        }
+      ],
+      "capacity_estimate": "sample string",
+      "summary": "sample string"
+    },
+    "compliance_and_regulatory": {
+      "required_certifications": [
+        {
+          "name": "sample string",
+          "issuing_body": "sample string",
+          "description": "sample string",
+          "estimated_timeline": "sample string",
+          "estimated_cost": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "permits_and_licenses": [
+        {
+          "name": "sample string",
+          "level": "sample string",
+          "description": "sample string",
+          "estimated_timeline": "sample string",
+          "estimated_cost": "sample string"
+        }
+      ],
+      "safety_standards": [
+        {
+          "standard_name": "sample string",
+          "description": "sample string",
+          "requirements": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "environmental_regulations": [
+        {
+          "regulation_name": "sample string",
+          "description": "sample string",
+          "requirements": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "recommended_certifications": [
+        {
+          "name": "sample string",
+          "description": "sample string",
+          "benefit": "sample string",
+          "estimated_cost": "sample string"
+        }
+      ],
+      "summary": "sample string"
+    }
+  }
+}

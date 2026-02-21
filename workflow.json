@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Industry Setup Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "equipment_agent",
+      "type": "Agent",
+      "label": "Equipment & Infrastructure Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "workflow_agent",
+      "type": "Agent",
+      "label": "Workflow Design Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "compliance_agent",
+      "type": "Agent",
+      "label": "Compliance & Regulatory Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Setup Plan Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "equipment_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "workflow_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "compliance_agent"
+    },
+    {
+      "source": "equipment_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "workflow_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "compliance_agent",
+      "target": "output_node"
+    }
+  ]
+}
